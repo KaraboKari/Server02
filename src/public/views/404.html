@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Jutsu Not Found</title>
+    <style>
+        :root {
+            --leaf-green: #4CAF50;
+            --ninja-orange: #FF9800;
+            --dark-bg: #1a1a1a;
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+
+        .error-code {
+            font-size: 8rem;
+            font-weight: bold;
+            color: var(--ninja-orange);
+            text-shadow: 4px 4px 0px rgba(255, 255, 255, 0.1);
+            margin: 0;
+        }
+
+        .message {
+            font-size: 1.5rem;
+            margin: 20px;
+        }
+
+        .ninja-icon{
+            height: 180px;
+            animation: flicker 2s infinite;
+        }
+
+        @keyframes flicker {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        .btn {
+            background-color: var(--leaf-green);
+            color: white;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #388E3C;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <img class="ninja-icon" src="../img/404_icon.png">
+    <h1 class="error-code">404</h1>
+    <p class="message">
+        Even with a <strong>Sharingan</strong>, we couldn't find this page.<br>
+        It must be hidden by a powerful <em>Genjutsu</em>.
+    </p>
+    
+    <a href="/" class="btn">Return to the Village</a>
+
+</body>
+</html>

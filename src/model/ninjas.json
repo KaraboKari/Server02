@@ -1,0 +1,24 @@
+{
+  "ninjas": [
+    {
+      "id": 1,
+      "name": "Hinata Uzumaki",
+      "rank": "Genin"
+    },
+    {
+      "id": 2,
+      "name": "Rock Lee",
+      "rank": "Genin"
+    },
+    {
+      "id": 3,
+      "name": "Sasuke Uchiha",
+      "rank": "Genin"
+    },
+    {
+      "id": 4,
+      "name": "Obito Uchiha",
+      "rank": "Genin"
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+/* 1. Basic Reset & Background */
+body {
+    background-color: #1a1a1a; /* Dark Ninja Theme */
+    font-family: 'Segoe UI', sans-serif;
+    color: #fff;
+    margin: 0;
+    padding: 40px;
+}
+
+header h1 {
+    text-align: center;
+    color: #ff4500; /* Naruto Orange */
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 50px;
+    border-bottom: 2px solid #ff4500;
+    display: inline-block;
+    width: 100%;
+}
+
+/* 2. The Grid Layout */
+main {
+    display: grid;
+    /* This makes it responsive: cards wrap automatically */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* 3. The Ninja Card */
+.ninja-card {
+    background: #2a2a2a;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #444;
+}
+/* 4. Image Control */
+.ninja-card img {
+    /* This ensures it never exceeds the card's width */
+    max-width: 100%; 
+    
+    /* Set a standard height so all cards look even */
+    height: 300px; 
+    
+    /* MAGIC PROPERTY: This ensures the image isn't stretched or squashed */
+    object-fit: contain; 
+    
+    /* Optional: subtle background for transparent PNGs */
+    background-color: rgba(255, 255, 255, 0.05); 
+    
+    border-radius: 10px;
+    margin-bottom: 15px;
+    display: block; /* Removes bottom whitespace gaps */
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Hover Effect - Makes it feel like a real app */
+.ninja-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(255, 69, 0, 0.2);
+    border-color: #ff4500;
+}
+
+/* 4. Image Control */
+.ninja-card img {
+    width: 100%;      /* Take up full card width */
+    height: 250px;    /* Fixed height for all images */
+    object-fit: contain; /* Keeps character proportions without squishing */
+    background: #333;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* 5. Typography */
+.ninja-card h2 {
+    margin: 10px 0;
+    font-size: 1.5rem;
+    color: #ff4500;
+}
+
+.type {
+    background: #444;
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    color: #ddd;
+}

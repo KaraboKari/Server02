@@ -1,0 +1,25 @@
+{
+  "name": "server02",
+  "version": "1.0.0",
+  "description": "The practice to escape tutorial hell",
+  "license": "ISC",
+  "author": "Dreamflash",
+  "type": "module",
+  "main": "/src/server.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx watch src/server.ts"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.2.1",
+    "tsx": "^4.21.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "date-fns": "^4.1.0",
+    "express": "^5.2.1",
+    "uuid": "^13.0.0"
+  }
+}

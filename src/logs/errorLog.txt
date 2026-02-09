@@ -1,0 +1,15 @@
+20260207	01:26:42	c34de151-05b7-4750-841a-fbd8147c31ba	Error	ENOENT: no such file or directory, stat 'C:\NodeJS\Server02\src\public\404.html'
+20260207	20:29:43	205bbde8-6845-495d-8128-67f3fa0b742d	ReferenceError	__dirname is not defined
+20260207	20:30:03	cc6553d2-586c-46b7-a942-f82a365de4a9	ReferenceError	__dirname is not defined
+20260207	20:30:04	fbaec4fa-18ad-41d5-b363-af6d53f70704	ReferenceError	__dirname is not defined
+20260207	20:30:20	ec5ffde5-afb2-482e-aaa8-3862e63a6b55	ReferenceError	__dirname is not defined
+20260207	20:30:36	47bc2ec0-96f7-4e5a-8911-dd7321f9ca55	ReferenceError	__dirname is not defined
+20260207	20:30:36	ebe1930b-7e9a-4ffb-a626-547572bac1e7	ReferenceError	__dirname is not defined
+20260207	20:32:04	1111729e-b240-49df-8468-0890c388d7ec	Error	ENOENT: no such file or directory, stat 'C:\NodeJS\Server02\file:\C:\NodeJS\Server02\src\routers\root.ts\public\views\index.html'
+20260207	20:32:05	0ca70161-e046-4561-8eae-66f3e03d9348	Error	ENOENT: no such file or directory, stat 'C:\NodeJS\Server02\file:\C:\NodeJS\Server02\src\routers\root.ts\public\views\index.html'
+20260207	20:33:26	cfe7d035-b85c-47f1-92ee-ae329ed621b1	Error	ENOENT: no such file or directory, stat 'C:\NodeJS\Server02\file:\C:\NodeJS\Server02\src\routers\public\views\index.html'
+20260207	20:35:14	445913f9-7d4e-4121-be43-cbd34ed6c847	Error	ENOENT: no such file or directory, stat 'C:\NodeJS\Server02\file:\C:\NodeJS\Server02\src\routers\public\views\index.html'
+20260207	20:35:22	cd0f3277-1c2d-48f4-a76c-841bc0054236	Error	ENOENT: no such file or directory, stat 'C:\NodeJS\Server02\file:\C:\NodeJS\Server02\src\routers\public\views\index.html'
+20260207	20:37:34	683a1451-fe51-42f3-b30f-5c6e8284c6b3	Error	ENOENT: no such file or directory, stat 'C:\NodeJS\Server02\src\routers\public\views\index.html'
+20260209	15:51:50	05a50388-41ba-4dd7-b2b1-9796a5457dca	SyntaxError	Unexpected token 'j', "json { "na"... is not valid JSON
+20260209	16:00:42	bbfd03be-1312-4a6b-a9ca-bc6f6fb9e7cc	SyntaxError	Unexpected token 'j', "json { "na"... is not valid JSON
